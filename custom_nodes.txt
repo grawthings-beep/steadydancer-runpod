@@ -1,0 +1,6 @@
+# name|git url|optional ref
+ComfyUI-WanVideoWrapper|https://github.com/kijai/ComfyUI-WanVideoWrapper.git
+ComfyUI-WanAnimatePreprocess|https://github.com/kijai/ComfyUI-WanAnimatePreprocess.git
+ComfyUI-KJNodes|https://github.com/kijai/ComfyUI-KJNodes.git
+ComfyUI-VideoHelperSuite|https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite.git
+cg-use-everywhere|https://github.com/chrisgoringe/cg-use-everywhere.git

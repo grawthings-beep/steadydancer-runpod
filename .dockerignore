@@ -1,0 +1,10 @@
+.git
+.github
+__pycache__
+*.pyc
+.DS_Store
+workflows/*.png
+workflows/*.mp4
+outputs/
+input/
+models/

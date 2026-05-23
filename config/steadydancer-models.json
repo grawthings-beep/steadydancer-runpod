@@ -1,0 +1,77 @@
+{
+  "models": [
+    {
+      "name": "SteadyDancer Wan2.1 FP8 diffusion model",
+      "enabled": true,
+      "url": "https://huggingface.co/Kijai/WanVideo_comfy_fp8_scaled/resolve/main/SteadyDancer/Wan21_SteadyDancer_fp8_e4m3fn_scaled_KJ.safetensors?download=true",
+      "path": "models/diffusion_models/SteadyDancer/Wan21_SteadyDancer_fp8_e4m3fn_scaled_KJ.safetensors",
+      "min_bytes": 16000000000,
+      "sha256": "4c712f84c994b4ead830d145c501e1065c75534a6bdb312dd695f907956ea97f",
+      "headers": {
+        "Authorization": "Bearer ${HF_TOKEN}"
+      }
+    },
+    {
+      "name": "Wan2.1 VAE",
+      "enabled": true,
+      "url": "https://huggingface.co/Wan-AI/Wan2.1-I2V-14B-480P/resolve/main/Wan2.1_VAE.pth?download=true",
+      "path": "models/vae/Wan2.1_VAE.pth",
+      "min_bytes": 200000000,
+      "sha256": "38071ab59bd94681c686fa51d75a1968f64e470262043be31f7a094e442fd981",
+      "headers": {
+        "Authorization": "Bearer ${HF_TOKEN}"
+      }
+    },
+    {
+      "name": "Wan UMT5 text encoder BF16",
+      "enabled": true,
+      "url": "https://huggingface.co/Kijai/WanVideo_comfy/resolve/main/umt5-xxl-enc-bf16.safetensors?download=true",
+      "path": "models/text_encoders/umt5-xxl-enc-bf16.safetensors",
+      "min_bytes": 11000000000,
+      "sha256": "4fa971faf306cad919033d5bbe192e571dc08452f800cbf2ec3c73977c01b2cc",
+      "headers": {
+        "Authorization": "Bearer ${HF_TOKEN}"
+      }
+    },
+    {
+      "name": "Wan CLIP Vision H",
+      "enabled": true,
+      "url": "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/clip_vision/clip_vision_h.safetensors?download=true",
+      "path": "models/clip_vision/clip_vision_h.safetensors",
+      "min_bytes": 500000000,
+      "headers": {
+        "Authorization": "Bearer ${HF_TOKEN}"
+      }
+    },
+    {
+      "name": "LightX2V 480p distill LoRA",
+      "enabled": true,
+      "url": "https://huggingface.co/Kijai/WanVideo_comfy/resolve/main/Lightx2v/lightx2v_I2V_14B_480p_cfg_step_distill_rank128_bf16.safetensors?download=true",
+      "path": "models/loras/lightx2v_I2V_14B_480p_cfg_step_distill_rank128_bf16.safetensors",
+      "min_bytes": 100000000,
+      "headers": {
+        "Authorization": "Bearer ${HF_TOKEN}"
+      }
+    },
+    {
+      "name": "WanAnimate YOLOv10m detector",
+      "enabled": true,
+      "url": "https://huggingface.co/Wan-AI/Wan2.2-Animate-14B/resolve/main/process_checkpoint/det/yolov10m.onnx?download=true",
+      "path": "models/detection/yolov10m.onnx",
+      "min_bytes": 60000000,
+      "headers": {
+        "Authorization": "Bearer ${HF_TOKEN}"
+      }
+    },
+    {
+      "name": "ViTPose large wholebody ONNX",
+      "enabled": true,
+      "url": "https://huggingface.co/JunkyByte/easy_ViTPose/resolve/main/onnx/wholebody/vitpose-l-wholebody.onnx?download=true",
+      "path": "models/detection/vitpose-l-wholebody.onnx",
+      "min_bytes": 300000000,
+      "headers": {
+        "Authorization": "Bearer ${HF_TOKEN}"
+      }
+    }
+  ]
+}
